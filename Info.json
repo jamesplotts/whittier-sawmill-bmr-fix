@@ -1,0 +1,22 @@
+{
+  "identifier": "jamesplotts/whittier-sawmill-bmr-fix",
+  "version": "0.1.0",
+  "name": "East Whittier Sawmill + BMR Yard Fix",
+  "author": "jamesplotts",
+  "license": "MIT",
+  "description": "Compatibility and bugfix patch for Chilly's East Whittier Sawmill 1.1.5 with BMR East Whittier Yard 0.2.16. Realigns the sawmill bypass junction at Nsc50mlco, restores BMR's Nsc506r0l switch rotation, removes the duplicate Pulpwood Yard segment S3dmxdy9e, and cleans up two orphan nodes.",
+  "scope": "optional",
+  "dependencies": {
+    "required": [
+      "rr/game >=0.6.0",
+      "bmr/east-whittier-yard ==0.2.16",
+      "chilly/east-whitter-sawmill ==1.1.5"
+    ]
+  },
+  "load": {
+    "after": [
+      "bmr/east-whittier-yard",
+      "chilly/east-whitter-sawmill"
+    ]
+  }
+}
