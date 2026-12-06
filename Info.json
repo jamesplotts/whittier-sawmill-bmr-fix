@@ -3,6 +3,7 @@
   "version": "0.1.0",
   "name": "East Whittier Sawmill + BMR Yard Fix",
   "author": "jamesplotts",
+  "url": "https://www.nexusmods.com/railroader/mods/2570",
   "license": "MIT",
   "description": "Compatibility and bugfix patch for Chilly's East Whittier Sawmill 1.1.5 with BMR East Whittier Yard 0.2.16. Realigns the sawmill bypass junction at Nsc50mlco, restores BMR's Nsc506r0l switch rotation, removes the duplicate Pulpwood Yard segment S3dmxdy9e, and cleans up two orphan nodes.",
   "scope": "optional",

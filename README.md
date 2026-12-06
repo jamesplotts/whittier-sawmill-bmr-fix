@@ -1,6 +1,7 @@
 # East Whittier Sawmill + BMR Yard Fix
 
 Source: https://github.com/jamesplotts/whittier-sawmill-bmr-fix
+Download: https://www.nexusmods.com/railroader/mods/2570 (or the GitHub releases)
 
 A lightweight compatibility and bugfix data mod for Railroader 0.6 (Maintenance of Way) that fixes the track alignment mismatch and waypoint errors between [BMR East Whittier Yard (MoW)](https://www.nexusmods.com/railroader/mods/1955) `0.2.16` and [Chilly's East Whittier Sawmill](https://www.nexusmods.com/railroader/mods/1967) `1.1.5`.
 
